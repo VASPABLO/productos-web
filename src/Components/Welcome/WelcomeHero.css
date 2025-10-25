@@ -1,0 +1,125 @@
+:root{
+    --hero-bg: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+}
+.welcome-hero{
+    width: 100%;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 8%;
+    background: var(--hero-bg);
+}
+.welcome-card{
+    max-width: 1100px;
+    width: 100%;
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+    border-radius: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 2rem;
+    padding: 2.4rem;
+    box-shadow: 0 20px 60px rgba(2,6,23,0.06), inset 0 1px 0 rgba(255,255,255,0.6);
+    position: relative;
+}
+.welcome-close{
+    position: absolute;
+    right: 14px;
+    top: 14px;
+    background: transparent;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+.welcome-left{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+}
+.welcome-logo{    
+    width: 140px;
+    filter: drop-shadow(0 6px 24px rgba(99,102,241,0.08));
+}
+.welcome-title{
+    font-size: 2.2rem;
+    margin: 0.2rem 0;
+    color: var(--text-color2);
+}
+.welcome-sub{
+    color: var(--text-color2);
+    opacity: 0.85;
+    max-width: 60ch;
+}
+.welcome-cta{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.btn-primary{
+    background: linear-gradient(90deg,#6366f1 0%, #60a5fa 100%);
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 8px 28px rgba(99,102,241,0.18);
+}
+.btn-outline{
+    background: transparent;
+    border: 1px solid #e6e9ef;
+    color: var(--text-color2);
+    padding: 10px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.dont-show{
+    margin-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text-color2);
+    font-size: 0.95rem;
+}
+.welcome-right{
+    border-radius: 10px;
+    background: linear-gradient(135deg,#eef2ff 0%, #e6f0ff 100%);
+}
+.catalog-card{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.2rem;
+}
+.catalog-image{
+    width: 100%;
+    height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg,#ffffff, #f3f6ff);
+    box-shadow: 0 8px 28px rgba(2,6,23,0.06);
+}
+.catalog-image img{
+    width: auto;
+    height: 100%;
+    object-fit: contain;
+}
+.catalog-caption{
+    font-weight: 600;
+    color: var(--text-color2);
+    opacity: 0.9;
+}
+@media (max-width: 900px){
+    .welcome-card{
+        grid-template-columns: 1fr;
+    }
+    .welcome-right{display:none}
+}
